@@ -82,4 +82,4 @@ In house project initializer that have it's own linter + code convention
 3. make using 
 `make`
 4. You can call it manually using `./semia -flag` or ideally and best practices you can move semia somewhere and add that file to the path, If place semia at `$HOME/bin` you can add this line at your bashrc or zsh `PATH=$PATH:$HOME/bin` and then test it by running semia 
-reference([[03-NOV-2026#Semia Introduced]]) 
+reference([[2026-11-03#Semia Introduced]]) 
