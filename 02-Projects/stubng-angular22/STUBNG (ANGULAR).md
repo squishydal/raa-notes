@@ -1,3 +1,8 @@
+---
+type: project
+topics: [stub-upgrades]
+status: done
+---
 # Playground Upgrade Recap: `stubng` → Angular 22 (Node 26 support)
 
 > **Playground path:** `~/Devel/001-bficx/workflow/cstuff/stubng` (no `.git`)

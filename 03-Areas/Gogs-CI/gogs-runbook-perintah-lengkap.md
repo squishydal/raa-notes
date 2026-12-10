@@ -1,3 +1,8 @@
+---
+type: runbook
+topics: [gogs-ci]
+status: active
+---
 # Runbook: Setup Hook Lint Gogs + hoverlint + Jenkins (perintah lengkap)
 
 Dokumen ini untuk mengulang seluruh setup dari nol. Setiap langkah punya: **perintah**, **hasil yang diharapkan**, dan **kalau gagal**. Ikuti urutannya, jangan loncat.

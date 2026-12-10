@@ -1,3 +1,8 @@
+---
+type: runbook
+topics: [laptop-setup]
+status: active
+---
 untuk menjalankan command me-list semua file di sebuah direktori, gunakan `ls -alt`. ls 
 
 untuk konfigurasi .yaml program profer, bisa gunakan sample di bawah ini

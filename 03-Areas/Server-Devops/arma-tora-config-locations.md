@@ -1,3 +1,8 @@
+---
+type: reference
+topics: [server-devops]
+status: active
+---
 # arma.tora: where everything lives
 
 Reference for the VM `devops-165` (Debian trixie) and the laptop `raa-bft`. Compiled from the conversation. Anything marked **(not seen)** was never shown, so verify it with the command next to it.

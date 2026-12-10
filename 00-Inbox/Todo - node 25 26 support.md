@@ -1,3 +1,8 @@
+---
+type: inbox
+topics: [stub-upgrades]
+status: inbox
+---
 f- buka workflow node-tester update support 25 26
 - bikin gjt support 25 and 26 make sure semua stub yang satu type dengan node works, stubng, stubreact, stubjs and etc
 - fork it 

@@ -1,3 +1,8 @@
+---
+type: project
+topics: [stub-upgrades]
+status: done
+---
 # Rekap Lengkap: Upgrade stubng ke Angular 22 (Node 26)
 
 Dibuat 24 November 2026, berdasarkan seluruh percakapan dan output terminal yang ditempel. Dokumen ini mencatat apa yang dilakukan, alasan di baliknya, apa yang sudah terbukti, dan apa yang belum.

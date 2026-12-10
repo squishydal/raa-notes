@@ -1,3 +1,8 @@
+---
+type: runbook
+topics: [gogs-ci]
+status: active
+---
 # Gogs pre-receive lint hook, SSH and Jenkins: setup recap
 
 Session date: 2026-11-17.

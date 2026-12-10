@@ -1,3 +1,8 @@
+---
+type: runbook
+topics: [server-devops]
+status: active
+---
 # arma.tora setup on Debian trixie (devops-165)
 
 Compiled from the working setup. Steps marked **(not seen)** were never shown in the conversation, so check them against the VM.

@@ -1,11 +1,23 @@
+---
+type: moc
+topic: gogs-ci
+---
 # MOC: Gogs, hooks and CI
 
-Lint on every push (pre-receive hook in Gogs), builds in Jenkins.
+Lint on every push (pre-receive hook in Gogs), builds in Jenkins. Related: [[MOC-Server-Devops]].
 
-- [[gogs-pre-receive-ringkasan]] — overview
-- [[gogs-pre-receive-setup]] — setup
-- [[gogs-runbook-perintah-lengkap]] — full command runbook
-- Journal: [[2026-11-05]] (githooks client vs server side), [[2026-11-04]] (cyclomatic complexity)
+## Notes
+```dataview
+TABLE type, status
+FROM "02-Projects" OR "03-Areas" OR "00-Inbox"
+WHERE contains(topics, "gogs-ci")
+SORT type ASC, file.name ASC
+```
 
-## Related
-- [[MOC-Server-Devops]]
+## Journal
+```dataview
+LIST
+FROM "01-Journal"
+WHERE contains(topics, "gogs-ci")
+SORT date ASC
+```

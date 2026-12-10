@@ -1,3 +1,8 @@
+---
+type: reference
+topics: [gogs-ci]
+status: active
+---
 # Ringkasan: Hook Lint di Gogs, SSH, dan Jenkins
 
 Tanggal sesi: 17 November 2026.
